@@ -8,11 +8,9 @@ Welcome to my GitHub! I'm a passionate Mechatronics Engineer focused on computer
 
 **Master of Science – Mechatronics**  
 *University of Siegen, Germany*  
-📍 *09/2019 – 06/2024*
 
 **B.Tech – Mechanical Engineering**  
 *Uka Tarsadia University, India*  
-📍 *07/2014 – 04/2018*
 
 ---
 ## 🧠 Technical Skills
@@ -20,13 +18,13 @@ Welcome to my GitHub! I'm a passionate Mechatronics Engineer focused on computer
 C++ | Docker | Python | TensorFlow | PyTorch | OpenCV | Numpy | Scipy | Sci-kit learn | JSON | XML | YAML | Matlab | Simulink | Matplotlib | Object Oriented Programming | SQL | MS Office | CUDA | ROS2 
 --
 
-### 📚 Master Thesis  
+### 📚 Master's Thesis  
 **IWT Wirtschaft und Technik GmbH**  
 📍 Friedrichshafen, Germany  
 🗓️ *01/2023 – 08/2023*
 
 
-## 📚 Research Contribution
+## 📚 Research Contributions
 
 **📌 Paper 1:** *3D Facade Element Extraction from Image-based Instance Segmentation and Scale-Invariant Object Contour Points*  -- [Read the published paper – ISPRS Archives, Volume XLVIII-G-2025, Pages 473–480](https://isprs-archives.copernicus.org/articles/XLVIII-G-2025/473/2025/)
 
