@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Venus
 
-Welcome to my GitHub! I'm a passionate Mechatronics Engineer focused on computer vision, deep learning, and AI-driven solutions — especially for remote sensing and urban environments. 
+Welcome to my GitHub! I'm a passionate Mechatronics Engineer focused on robotics, computer vision, deep learning, and AI-driven solutions — especially for remote sensing and urban environments. 
 
 ---
 
