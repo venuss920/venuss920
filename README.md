@@ -41,7 +41,7 @@ DOI: [10.5194/isprs-annals-XII-4-W1-2026-121-2026](https://doi.org/10.5194/isprs
 
 ## 📫 Let's Connect!
 
-- 📧 Email: *shah.venus03@gmail.com*  
+- 📧 Email: *venusshah@outlook.de*  
 - 🔗 LinkedIn: [(https://www.linkedin.com/in/venus-shah-8a559610b/)] 
 
 
