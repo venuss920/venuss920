@@ -1,7 +1,7 @@
 # 👋 Hello, I'm Venus
 
 Welcome to my GitHub! I'm a passionate Mechatronics Engineer focused on robotics, ROS2, computer vision, deep learning, sensor fusion, and AI-driven solutions. 
-Sprachkenntnisse: Deutsch/English
+
 ---
 
 ## 🎓 Education
@@ -11,6 +11,9 @@ Sprachkenntnisse: Deutsch/English
 
 **B.Tech – Mechanical Engineering**  
 *Uka Tarsadia University, India*  
+
+## Sprachkenntnisse / Language: 
+Deutsch B1 / English C1
 
 ---
 ## 🧠 Technical Skills
